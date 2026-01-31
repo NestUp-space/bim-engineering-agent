@@ -1,0 +1,26 @@
+# Core LangGraph packages
+langgraph>=0.2.0
+langgraph-cli[inmem]
+
+# LLM providers and utilities
+langchain>=0.3.0
+langchain-openai>=0.2.0
+langchain-anthropic>=0.2.0
+langchain-core>=0.3.0
+langgraph-sdk>=0.1.0
+
+# Configuration and validation
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+
+# Geometry libraries for BIM
+shapely>=2.0.0
+trimesh[easy]>=4.0.0
+numpy-stl>=3.0.0
+numpy>=1.24.0
+
+# Web deployment
+fastapi>=0.110.0
+uvicorn>=0.27.0
+streamlit>=1.30.0
+requests>=2.31.0

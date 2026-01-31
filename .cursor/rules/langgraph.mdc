@@ -1,0 +1,22 @@
+---
+description: LangGraph development standards
+globs:
+  - "**/*.py"
+alwaysApply: true
+---
+
+# LangGraph Patterns
+- Use StateGraph with TypedDict for state definitions
+- Include proper type hints from typing module
+- Use @tool decorator for tool definitions
+- Follow the pattern: from langgraph.graph import StateGraph, START, END
+
+# Project Structure
+- Keep state definitions in state/schemas.py
+- Keep nodes in nodes/ directory
+- Keep tools in tools/ directory
+
+# Code Style
+- Use type hints for all functions
+- Add docstrings explaining what each node/tool does
+- Use async/await for I/O operations where appropriate

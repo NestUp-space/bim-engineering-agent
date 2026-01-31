@@ -1,0 +1,10 @@
+{
+  "dependencies": [
+    "langchain-openai",
+    "./bim_agent"
+  ],
+  "graphs": {
+    "bim_agent": "./bim_agent/agent.py:graph"
+  },
+  "env": "./.env"
+}
